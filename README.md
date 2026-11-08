@@ -18,6 +18,14 @@ streaming LLM client is hardened for the ways local models fail, and stands on
 its own.
 · [documentation](https://pkg.go.dev/github.com/TaraTheStar/azoth)
 
+And one that is neither Go nor AI:
+
+**[microfreak-dfu](https://github.com/TaraTheStar/microfreak-dfu)** — update an
+Arturia MicroFreak's firmware from Linux, where MIDI Control Center does not
+run. The same USB DFU exchange MCC performs, from a browser tab or a Python
+command line.
+· [updater](https://tarathestar.github.io/microfreak-dfu/)
+
 <sub>☾ ✶ ☽</sub>
 
 Everything together at **[tarathestar.github.io](https://tarathestar.github.io/)**.
