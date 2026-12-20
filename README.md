@@ -3,8 +3,9 @@ synth, with no vendor's cloud or permission in between.
 
 ### Local AI
 
-Local-first AI tools in Go. They run against whatever model you already serve,
-on a network you control. No cloud dependency, no accounts, no telemetry.
+Local-first AI tools in Go: the box that serves the model, and what runs against
+it, on a network you control. No cloud dependency, no vendor accounts, no
+telemetry.
 
 **[ensō](https://github.com/TaraTheStar/enso)** (円相): a small TUI coding
 agent for the terminal. Point it at any OpenAI-compatible chat endpoint and it
@@ -15,6 +16,18 @@ reads, writes, and runs, with the tool loop visible as it happens.
 a small robot on your desk. It wakes when called, listens, thinks, and answers
 aloud, with speech, language, and voice all served from your own machine.
 · [documentation](https://tarathestar.github.io/familiar/)
+
+**[fintan](https://github.com/TaraTheStar/fintan)**: a private assistant for
+the people of one household, on a box they own. Each person has their own
+personas, conversations, and memory, which nobody else on the box can read.
+People join with a passkey, and code runs only in containers.
+· [documentation](https://tarathestar.github.io/fintan/)
+
+**[gabija](https://github.com/TaraTheStar/gabija)**: tends a local-LLM server
+on an AMD Strix Halo box: the engines that run models on the GPU, and the
+models they serve, kept in step with a shared list of recommendations. It can
+install fintan beside them.
+· [documentation](https://tarathestar.github.io/gabija/)
 
 **[azoth](https://github.com/TaraTheStar/azoth)**: the shared foundation the
 others are built from: model clients, storage, paths, tooling, IPC. Its
