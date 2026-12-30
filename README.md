@@ -45,6 +45,12 @@ run. The same USB DFU exchange MCC performs, from a browser tab or a Python
 command line.
 · [updater](https://tarathestar.github.io/microfreak-dfu/)
 
+**[kinnara](https://github.com/TaraTheStar/kinnara)**: packs for the OP-1
+Field's open-field platform. The first is iris, a chord instrument: chord
+buttons under the left hand, one root key under the right, on whatever synth
+sound the unit is on.
+· [manual](https://github.com/TaraTheStar/kinnara/blob/main/iris/manual.md)
+
 ### Mobile Linux
 
 Debian and mainline Linux as a daily phone OS.
